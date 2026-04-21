@@ -1,7 +1,7 @@
 fastapi==0.115.12
 uvicorn[standard]==0.34.2
 azure-eventhub==5.15.0
-python-dotenv==1.1.0
+python-dotenv==1.2.2
 azure-eventhub-checkpointstoreblob-aio==1.2.0
 azure-monitor-query==1.4.1
 azure-cosmos==4.9.0
